@@ -1,0 +1,29 @@
+body{
+    background-color: black;
+    color: white;
+}
+.btn-custom{
+    width: 200px;
+    border: solid 1px;
+    border-color: rgb(245, 130, 32);
+    color: white;
+}
+
+.btn-custom:hover{
+    background-color: rgb(245, 130, 32);
+    color: black;
+}
+
+.countdown-panel{
+    border: solid 1px;
+    border-color: rgb(245, 130, 32);
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-bottom: 10px;
+}
+
+
